@@ -8,6 +8,6 @@ The Terminology Engine V2 (TEv2) is a project under eSSIF-Lab, encompassing a se
 - It was used as a test bed for the development of the CTWG Toolkit, showcasing its potential for broader applications within the domain of terminology management[[8](source)].
   
 ### Tags
-#TerminologyManagement #Specification #Toolkit #Documentation #eSSIF-Lab #TEv2
+#TerminologyManagement #Specification #Toolkit #Documentation #eSSIF-Lab #TEv2 #tev2
 
 
