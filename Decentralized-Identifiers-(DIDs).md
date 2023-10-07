@@ -5,5 +5,5 @@ Decentralized Identifiers (DIDs) are a new type of identifier that enables verif
 This [Decentralized Identifiers](https://www.w3.org/TR/did-core/) specification was published by the [Decentralized Identifier Working Group](https://www.w3.org/groups/wg/did) as a Recommendation using the [Recommendation track](https://www.w3.org/2021/Process-20211102/#recs-and-notes).
 
 ## Tags
-#did #decentralized-identifier
+#did #decentralized-identifier #tev2
 
